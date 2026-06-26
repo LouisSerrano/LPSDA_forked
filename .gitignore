@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Generated data & outputs (kept local, not pushed)
+data/
+plots/
+*.h5
+*.hdf5
+*.png
+
+# Envs
+.venv/
